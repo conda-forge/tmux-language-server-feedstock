@@ -1,7 +1,7 @@
 schema_version: 1
 
 context:
-  version: "0.1.2"
+  version: "0.1.3"
 
 package:
   name: tmux-language-server
@@ -9,7 +9,7 @@ package:
 
 source:
   url: https://pypi.org/packages/source/t/tmux-language-server/tmux_language_server-${{ version }}.tar.gz
-  sha256: 333b69c75be1e7efd27c77e3e7e018d03f0dc102d21857009bb6b0e6be52e803
+  sha256: 0d73a8c7fa53aa2d63be59165a4f2ee3aa3097fccd5e9e8bc094582c4dcbd904
 
 build:
   number: 0
